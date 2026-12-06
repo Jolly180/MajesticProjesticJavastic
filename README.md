@@ -29,8 +29,8 @@ Applicazione desktop per la gestione di una cartoleria (catalogo articoli, magaz
 * **Persistenza su database:** salvataggio e lettura strutturata dei dati su **MariaDB**.
 
 ## Avvio rapido con Docker
-1. eseguire il comando docker compose up -d
-
+1. avviare il docker container con: docker compose up -d
+2. avviare javaFX tramite maven mvn javafx:run
 
 ## Configurazione del database (MariaDB)
 

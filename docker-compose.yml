@@ -1,0 +1,15 @@
+services:
+  db:
+      image:mariadb:11
+      container_name: cartoleria_db
+      restart:unless-stopped
+      envirorment:
+        MARIADB_ROOT_PASSWORD: root
+        MARIADB_DATABASE: cartoleria
+      ports:
+        - "3306:3306"
+      volumes:
+        -./sql/dump.sql:/docker-entrypoint-initdb.d/dump.sql
+        -mariadb_data:/var/lib/mysql
+      volumes:
+        mariadb_data
