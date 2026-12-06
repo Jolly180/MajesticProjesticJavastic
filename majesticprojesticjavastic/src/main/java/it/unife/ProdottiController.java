@@ -1,7 +1,10 @@
 package it.unife;
 
 import java.io.IOException;
+
 import javafx.fxml.FXML;
+
+@SuppressWarnings("unused")
 
 public class ProdottiController {
 

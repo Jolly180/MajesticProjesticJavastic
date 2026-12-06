@@ -1,0 +1,8 @@
+.root{
+        -fx-base: #1e1e1e;
+        -fx-background: #1e1e1e;
+
+}
+.label, .text, .button, .checkbox{
+    -fx-text-fill: #ffffff;
+} 
